@@ -12,22 +12,24 @@ LifeLedger is a Django-based web application that helps users manage important p
 - Search and filter documents
 - Password reset functionality
 
+
 ## Screenshots
 
 ### Dashboard
-![Dashboard](screenshots/Dashboard.png)
+![Dashboard](<screenshots/Dasboard.png>)
 
 ### Login Page
-![Login](screenshots/Login Page.png)
+![Login Page](<screenshots/Login Page.png>)
 
 ### All Documents
-![All Documents](screenshots/All Document.png)
+![All Documents](<screenshots/All Documents.png>)
 
 ### Add Document
-![Add Document](screenshots/Add Document.png)
+![Add Document](<screenshots/Add Document.png>)
 
 ### Upcoming Expiries
-![Upcoming Expiries](screenshots/Upcoming Expiries.png)
+![Upcoming Expiries](<screenshots/Upcoming expiries.png>)
+
 
 ## Technology Stack
 
